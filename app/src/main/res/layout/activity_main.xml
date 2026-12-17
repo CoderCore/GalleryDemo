@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@+id/gallery_root" xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101114">
+
+    <com.demo.gallery.TimelineCanvasView android:id="@+id/timeline"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/h_padding"
+        android:paddingEnd="@dimen/h_padding">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/tab_photos"
+                android:includeFontPadding="false" android:shadowColor="#33000000" android:shadowRadius="3" android:shadowDy="1"
+                android:textColor="#FFFFFFFF"
+                android:gravity="center_vertical" android:minHeight="48dp" android:textSize="31sp" android:fontFamily="sans-serif-black"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:singleLine="true"
+                android:includeFontPadding="false" android:shadowColor="#33000000" android:shadowRadius="3" android:shadowDy="1"
+                android:textColor="#FFFFFFFF"
+                android:textSize="14sp" android:textStyle="bold" android:fontFamily="sans-serif" android:letterSpacing="0.014" android:ellipsize="end" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btn_search"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:layout_gravity="top" android:layout_marginTop="4dp" android:tint="#FFFFFFFF" android:background="@android:color/transparent"
+            android:contentDescription="@string/search"
+            android:src="@drawable/bar_search" />
+        <ImageView android:id="@+id/bar_more" android:layout_width="38dp" android:layout_height="38dp"
+            android:layout_gravity="top" android:layout_marginTop="4dp" android:layout_marginStart="10dp"
+            android:src="@drawable/bar_more" android:background="@android:color/transparent"
+            android:contentDescription="@string/bar_more" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/bottom_nav" android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="54dp"
+        android:layout_gravity="bottom" android:gravity="center" android:clickable="true">
+        <ImageButton android:id="@+id/btn_columns" android:layout_width="54dp" android:layout_height="54dp"
+            android:src="@drawable/bar_picked" android:tint="#FFFFFF" android:contentDescription="@string/columns"
+            android:background="?android:attr/selectableItemBackgroundBorderless" />
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+            android:layout_marginHorizontal="21dp" android:paddingHorizontal="7dp" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+                android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:tint="#FFFFFF" android:src="@drawable/bar_photo" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="9sp" android:layout_marginTop="2dp" android:includeFontPadding="false" android:fontFamily="sans-serif-medium"
+                    android:textColor="#FFFFFF" android:text="@string/nav_photos" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+                android:orientation="vertical" android:gravity="center">
+                <ImageView android:layout_width="24dp" android:layout_height="24dp" android:tint="#C8FFFFFF" android:src="@drawable/bar_album" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="9sp" android:layout_marginTop="2dp" android:includeFontPadding="false" android:fontFamily="sans-serif-medium"
+                    android:textColor="#C8FFFFFF" android:text="@string/bar_album" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:layout_width="54dp" android:layout_height="54dp" android:padding="15dp"
+            android:tint="#FFFFFF" android:src="@drawable/bar_filter" android:contentDescription="@string/bar_filter" />
+    </LinearLayout>
+</FrameLayout>

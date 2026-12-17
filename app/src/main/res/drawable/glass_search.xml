@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <!-- Solid oval over the already blurred toolbar; no radial fade. -->
+    <solid android:color="#7F000000" />
+</shape>

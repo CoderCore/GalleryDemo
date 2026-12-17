@@ -1,0 +1,17 @@
+.DS_Store
+.gradle/
+.idea/
+*.iml
+local.properties
+**/build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+*.bak
+/bars-*/
+/slider-*/
+/version-*/
